@@ -1,3 +1,6 @@
 Welcome to AWS & DEVOPS
 
-Contact Details are : +91 99999 99999
+Courses offered at JHC : 
+    AWS & DevOps
+    Gen AI
+     Java & Python Full Stack
