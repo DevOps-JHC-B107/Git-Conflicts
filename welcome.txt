@@ -1,1 +1,6 @@
 Welcome to AWS & DEVOPS
+
+Courses offered at JHC : 
+    AWS & DevOps
+    Gen AI
+     Java & Python Full Stack
