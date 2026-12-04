@@ -7,3 +7,5 @@ Courses offered at JHC :
 
 Contact Details are : +91 9999999999
 Thank you for Joining on time...
+
+AWS Services :  Ec2, IAM< S3, VPC, EBS , EFS, ELB, ASG, Lambda, CW, KMS, SNS , SQS and etc..
