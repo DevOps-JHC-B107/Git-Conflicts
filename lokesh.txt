@@ -7,6 +7,3 @@ learning GIT
 update!!
 
 working on git
-
-merge with main branch...
-
